@@ -1,0 +1,42 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: rgb(161, 217, 236);
+  padding: 10px;
+  transition: background-color;
+}
+ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+li {
+  margin: 0 15px;
+}
+a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+}
+a:hover {
+  color: white;
+  background-color: rgb(118, 118, 183);
+  padding: 5px;
+  border-radius: 5px;
+}
+.scrolled {
+  background-color: rgb(118, 118, 183);
+}
+section {
+  height: 100vh;
+  padding-top: 80px;
+  text-align: center;
+  font-size: 30px;
+}
